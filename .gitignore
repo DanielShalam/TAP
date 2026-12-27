@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+/features/
+/results/
+.DS_Store
+.venv/
+/figs/teaser/data/
+/figs/teaser/*.pdf
+/figs/teaser/*.png
+/figs/*.pdf
+*.egg-info/
+/build/
